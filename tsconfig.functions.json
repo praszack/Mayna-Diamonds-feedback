@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "es2020",
+    "module": "commonjs",
+    "outDir": "netlify/functions",
+    "rootDir": "netlify/functions-ts",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true
+  },
+  "include": [
+    "netlify/functions-ts/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
